@@ -1,0 +1,35 @@
+{
+  "name": "STM32EMMC",
+  "version": "1.4.0",
+  "description": "Arduino and PlatformIO library for eMMC access over the STM32 SDMMC peripheral, adapted from stm32duino's SD library.",
+  "keywords": [
+    "stm32",
+    "emmc",
+    "sdmmc",
+    "storage",
+    "fatfs"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DrewBrandt/STM32EMMC.git"
+  },
+  "homepage": "https://github.com/DrewBrandt/STM32EMMC",
+  "authors": [
+    {
+      "name": "Several"
+    },
+    {
+      "name": "stm32duino",
+      "maintainer": true
+    }
+  ],
+  "license": "UNKNOWN",
+  "frameworks": "arduino",
+  "platforms": "ststm32",
+  "headers": "STM32EMMC.h",
+  "dependencies": [
+    {
+      "name": "FatFs"
+    }
+  ]
+}
