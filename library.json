@@ -29,7 +29,7 @@
   "headers": "STM32EMMC.h",
   "dependencies": [
     {
-      "name": "FatFs"
+      "name": "stm32duino/FatFs"
     }
   ]
 }
